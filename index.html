@@ -2,320 +2,332 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self';">
-
-    <title>Document</title>
-    <link rel="stylesheet" href="sttles_responsive.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Harimohan Nishad - Web Developer | HTML, CSS, JavaScript Specialist">
+    <meta name="keywords" content="web developer, frontend, portfolio, HTML, CSS, JavaScript">
+    <meta name="author" content="Harimohan Nishad">
+    <meta name="theme-color" content="#0F172A">
+    
+    <title>Harimohan Nishad | Web Developer</title>
+    
     <link rel="stylesheet" href="styles.css">
-     
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-  
-
-    <!-- nav bar  -->
-    <div class="navbar">
-<nav id="desktop-nav">
-    <div class="logo">Harimohan</div>
-   
-    <div>
-        <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#blogs">Blogs</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </div>
-</nav>
-</div>
-<!-- hamburger nav  -->
-
-
-
-<nav id="hamburger-nav">
-    <div class="logo">Hairy</div>
-    <div class="hamburger-menu">
-        <div class="hamburger-icon">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
-        <div class="menu-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#blogs">Blogs</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </div>
-    </div>
-</nav>
-
-<!-- profile  -->
-
-
-<section id="profile">
-    <div class="section__pic-container">
-        <img decoding="async" id="profile1" src="IMG_7012.JPG" alt="Harimohan Nishad profile picture" title="Harimohan Nishad" />
-    </div>
-    <div class="section__text">
-        <p class="section__text__p1">Hello, I'm</p>
-        <h1 class="title">Harimohan Nishad</h1>
-        <p class="section__text__p2">Web  Developer</p>
-        <div class="btn-container">
-            <a href="#profile" target="_blank" rel="noopener">
-                <button class="btn btn-color-2">
-                    See Resume
-
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-accent">&lt;</span>Harimohan<span class="logo-accent">/&gt;</span>
+            </div>
+            
+            <!-- Desktop Menu -->
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            
+            <!-- Theme Toggle & Hamburger -->
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" title="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
                 </button>
-            </a>
-            <button class="btn btn-color-1">
-                Contact Info
-            </button>
-        </div>
-
-    <!-- social media -->
-     
-        <div id="socials-container">
-            <a target="_blank" href="https://www.linkedin.com/" rel="noopener">
-                <img decoding="async" src="linkedin.png" alt="My LinkedIn profile" class="icon" />
-            </a>
-
-            <a target="_blank" href="https://github.com/" rel="noopener">
-                <img decoding="async" src="github.png" alt="My Github profile" class="icon" />
-            </a>
-        </div>
-    </div>
-</section>
-
-
-<!-- about  -->
-
-<section id="about">
-    <p class="section__text__p1">Get To Know More</p>
-    <h1 class="title" id="aboutTitle">About Me</h1>
-    <div class="section-container">
-
-        <div class="about-details-container">
-            <div class="about-containers">
-                <div class="details-container">
-                    <img decoding="async" src="expericence.png" alt="Experience icon" class="icon" />
-                    <h3>Educational Experience</h3>
-                    <p>2+ years <br />Frontend/Backend Development</p>
-                </div>
-                <div class="details-container">
-                    <img decoding="async" src="education.png" alt="Education icon" class="icon" />
-                    <h3>Education</h3>
-                    <p>Bachelor of Technology<br /></p>
-                </div>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
             </div>
-            <div class="text-container">
-                <p style="line-height: 1.8; font-size: 1.1rem;">
-                    <span class="highlight"></span>
-                    I'm a <span class="highlight">Web Developer</span> from India, specializing in crafting dynamic, user-friendly, and 
-                    <span class="highlight">HTML, CSS, and JavaScript</span>-powered webpages. With a deep understanding of web 
-                    development principles, I ensure every design embodies <span class="highlight">responsiveness, performance, and creativity</span>. 
-                    <br><br> I excel at transforming complex ideas into simple, intuitive, and visually compelling web designs. 
-                    My approach prioritizes creating engaging user experiences while maintaining a keen eye on <span class="highlight">UI/UX design</span> and modern aesthetics.
-                    <br><br>
-                    With experience in building high-performing, responsive, and visually captivating web pages, I aim to deliver a 
-                    <span class="highlight">unique and seamless user experience</span>. My passion for web development drives me to continuously explore 
-                    innovative trends and techniques, ensuring every project stands out and fulfills its purpose.
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Hi, I'm <span class="highlight">Harimohan Nishad</span></h1>
+                <p class="hero-subtitle">Full Stack Web Developer</p>
+                <p class="hero-description">
+                    I craft beautiful, responsive, and high-performance web experiences using modern technologies.
                 </p>
-                
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com" target="_blank" rel="noopener" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener" title="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:haiiry242025@gmail.com" title="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
             </div>
-        </div>
-    </div>
-    <!-- arrow icon  -->
-    
-</section>
-
-<!-- experience  -->
-
-
-<section id="experience">
-    <p class="section__text__p1">Explore My</p>
-    <h1 class="title">Experience</h1>
-    <div class="experience-details-container">
-        <div class="about-containers">
-            <div class="details-container">
-                <h2 class="experience-sub-title">Frontend Development</h2>
-                <div class="article-container">
-                    <article>
-                        <img decoding="async" src="html.png" alt="Experience icon" class="icon" />
-                        <div>
-                            <h3>HTML5</h3>
-                            <p>Frontend</p>
-                            
-                        </div>
-                    </article>
-                    <article>
-                        <img decoding="async" src="css.png " alt="css" icon class="icon" />
-                        <div>
-                            <h3>CSS3</h3>
-                            <p>Frontend</p>
-                            
-                        </div>
-                    </article>
-                    <article>
-                        <img decoding="async" src="javascript.png" alt="js" class="icon" />
-                        <div>
-                            <h3>JavaScript</h3>
-                            <p>Frontend</p>
-                          
-                        </div>
-                    </article>
-                    <article>
-                        <img decoding="async" src="react.png" alt="Experience icon" class="icon" />
-                        <div>
-                            <h3>React</h3>
-                            <p>Intermediate</p>
-                        </div>
-                    
-            </div>
-            <div class="details-container">
-                <h2 class="experience-sub-title">Development Tools &amp; Softwares</h2>
-                <div class="article-container">
-                    <article>
-          <img decoding="async" src="git.png" alt="Experience icon" class="icon" />
-          <div>
-            <h3>Git</h3>
-            <p>Basic</p>
-          </div>
-        </article> 
-                    <article>
-                        <img decoding="async" src="github.png" alt="Experience icon" class="icon" />
-                        <div>
-                            <h3>GitHub</h3>
-                            <p>Intermediate</p>
-                        </div>
-                    </article>
-                    <article>
-                        <img decoding="async" src="figma.png" alt="Experience icon" class="icon" />
-                        <div>
-                            <h3>Figma</h3>
-                            <p>Intermediate</p>
-                        </div>
-                    </article>
-                    <article>
-                        <img decoding="async" src="canva.png" alt="Experience icon" class="icon" />
-                        <div>
-                            <h3>Canva</h3>
-                            <p>Intermediate</p>
-                        </div>
-                    </article>
-                  
-
-
+            <div class="hero-image">
+                <div class="profile-wrapper">
+                    <img src="IMG_7012.JPG" alt="Harimohan Nishad" class="profile-img">
                 </div>
             </div>
         </div>
-    </div>
- 
-</section>
-
-
-<!-- projects section  -->
-
-
-<section id="projects">
-    <p class="section__text__p1">Browse My Recent</p>
-    <h1 class="title">Projects</h1>
-    <div class="experience-details-container">
-        <div class="about-containers">
-            <div class="details-container color-container">
-                <div class="article-container">
-                    <img decoding="async" src="project.png" alt="Project 1" class="project-img" />
-                </div>
-                <h2 class="experience-sub-title project-title">Calculator</h2>
-                <div class="btn-container">
-                    <a target="_blank" href="#" rel="noopener">
-                        <button class="btn btn-color-2 project-btn">
-                            Github
-                        </button>
-                    </a>
-
-                    <a target="_blank" href="#" rel="noopener">
-                        <button class="btn btn-color-2 project-btn">
-                            Live Demo
-                        </button>
-                    </a>
-                </div>
-            </div>
-            <div class="details-container color-container">
-                <div class="article-container">
-                    <img decoding="async" src="project.png" alt="Project 2" class="project-img" />
-                </div>
-                <h2 class="experience-sub-title project-title">Zomato</h2>
-                <div class="btn-container">
-                    <a href="#" target="_blank" rel="noopener">
-                        <button class="btn btn-color-2 project-btn">
-                            Github
-                        </button>
-                    </a>
-                    <a target="_blank" href="#" rel="noopener">
-                        <button class="btn btn-color-2 project-btn">
-                            Live Demo
-                        </button>
-                    </a>
-                </div>
-            </div>
-            <div class="details-container color-container">
-                <div class="article-container">
-                    <img decoding="async" src="project.png" alt="Project 3" class="project-img" />
-                </div>
-                <h2 class="experience-sub-title project-title" style="font-size: 1.2rem">Book My Show</h2>
-                <div class="btn-container">
-                    <a href="#" target="_blank" rel="noopener">
-                        <button class="btn btn-color-2 project-btn">
-                            Github
-                        </button>
-                    </a>
-                    <a target="_blank" href="#" rel="noopener">
-
-                        <button class="btn btn-color-2 project-btn">
-                            Live Demo
-                 
-
-
-</section>
-
- 
-
-
-<section id="contact">
-    <p class="section__text__p1">Get in Touch</p>
-    <h1 class="title">Contact Me</h1>
-    <div class="contact-info-upper-container">
-        <div class="contact-info-container">
-            <img decoding="async" src="email_3178158.png" alt="Email icon" class="icon contact-icon email-icon" />
-            <p><a href="mailto:haiiry242025@gmail.com">haiiry242025@gmail.com</a></p>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <i class="fas fa-chevron-down"></i>
         </div>
-        <div class="contact-info-container">
-            <img decoding="async" src="linkedin.png" alt="LinkedIn icon" class="icon contact-icon" />
-            <p><a target="_blank" href="https://www.linkedin.com/" rel="noopener">LinkedIn</a></p>
-        </div>
-    </div>
-</section>
+    </section>
 
-<!-- foooooter  -->
-<div class="foot">
-    <footer >
-        <nav>
-            <div class="nav-links-container">
-                <ul class="nav-links">
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#experience">Experience</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#blogs">Blogs</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
+    <!-- ========== ABOUT SECTION ========== -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm a passionate <strong>Web Developer</strong> from India with a love for creating dynamic, 
+                        user-friendly web experiences. With expertise in <strong>HTML5, CSS3, and JavaScript</strong>, 
+                        I specialize in building responsive and performant websites.
+                    </p>
+                    <p>
+                        My journey in web development is driven by a commitment to excellence and continuous learning. 
+                        I believe in writing clean, maintainable code and following best practices to deliver solutions 
+                        that not only look great but also perform exceptionally.
+                    </p>
+                    <p>
+                        When I'm not coding, you can find me exploring new technologies, contributing to open-source projects, 
+                        or sharing knowledge with the developer community.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <h3>2+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>10+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>5+</h3>
+                        <p>Technologies</p>
+                    </div>
+                </div>
             </div>
-        </nav>
-        <p>Copyright &#169; 2024 @Harimohan. All Rights Reserved.</p>
+        </div>
+    </section>
+
+    <!-- ========== SKILLS SECTION ========== -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            
+            <div class="skills-grid">
+                <!-- Frontend -->
+                <div class="skill-category">
+                    <h3 class="category-title">Frontend Development</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML5</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-css3-alt"></i>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-js-square"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-react"></i>
+                            <span>React</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-code"></i>
+                            <span>Responsive Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="skill-category">
+                    <h3 class="category-title">Tools & Platforms</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <i class="fab fa-git-alt"></i>
+                            <span>Git</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-pen-fancy"></i>
+                            <span>Figma</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-paint-brush"></i>
+                            <span>UI/UX Design</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-cube"></i>
+                            <span>Web Performance</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROJECTS SECTION ========== -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="project.png" alt="Calculator App">
+                        <div class="project-overlay">
+                            <p>A modern calculator app with a clean UI</p>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Calculator App</h3>
+                        <p>Built with HTML5, CSS3, and JavaScript. Features a responsive design and smooth animations.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="link-btn" target="_blank">GitHub</a>
+                            <a href="#" class="link-btn primary" target="_blank">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="project.png" alt="Zomato Clone">
+                        <div class="project-overlay">
+                            <p>A Zomato-like food delivery platform UI</p>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Zomato Clone</h3>
+                        <p>A responsive food delivery platform clone with menu browsing and order management features.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="link-btn" target="_blank">GitHub</a>
+                            <a href="#" class="link-btn primary" target="_blank">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="project.png" alt="Book My Show Clone">
+                        <div class="project-overlay">
+                            <p>A movie booking platform clone</p>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Book My Show Clone</h3>
+                        <p>An interactive movie booking platform with cinema selection and seat booking functionality.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="link-btn" target="_blank">GitHub</a>
+                            <a href="#" class="link-btn primary" target="_blank">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Let's Work Together</h2>
+            <p class="contact-subtitle">Have a project in mind? Let's collaborate!</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:haiiry242025@gmail.com">haiiry242025@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fab fa-linkedin"></i>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <a href="https://linkedin.com" target="_blank" rel="noopener">Visit Profile</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fab fa-github"></i>
+                        <div>
+                            <h4>GitHub</h4>
+                            <a href="https://github.com" target="_blank" rel="noopener">View Repositories</a>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Harimohan Nishad. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+        </div>
     </footer>
-</div>
 
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
 
+    <script src="script.js"></script>
 </body>
-
 </html>
